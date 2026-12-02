@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "generated_at": "2026-12-03T01:02:12+07:00",
+    "timezone": "Asia/Jakarta",
+    "version": "0.1.0",
+    "pipeline_run_id": "manual-or-gha"
+  },
+  "status": {
+    "score": 35,
+    "level": "GREEN",
+    "headline": "Kondisi relatif stabil.",
+    "recommended_action": "Kondisi relatif stabil. Lanjutkan pemantauan rutin.",
+    "components": {
+      "currency_stress": 0,
+      "commodity_stress": 0,
+      "geopolitical_stress": 25,
+      "uncertainty_penalty": 10
+    }
+  },
+  "market": {
+    "fx": {
+      "usdidr": {
+        "symbol": "USDIDR",
+        "rate": 18359.474467,
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-03T01:02:11+07:00",
+        "source": "open.er-api.com"
+      }
+    },
+    "commodities": [
+      {
+        "symbol": "BRENT",
+        "name": "Brent Crude Oil",
+        "price": 82.4,
+        "unit": "USD/bbl",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-03T01:02:11+07:00",
+        "source": "fallback"
+      },
+      {
+        "symbol": "GOLD",
+        "name": "Gold",
+        "price": 2650.0,
+        "unit": "USD/oz",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-03T01:02:11+07:00",
+        "source": "fallback"
+      },
+      {
+        "symbol": "CPO",
+        "name": "Crude Palm Oil",
+        "price": 920.0,
+        "unit": "USD/MT",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-03T01:02:11+07:00",
+        "source": "fallback"
+      }
+    ]
+  },
+  "geopolitics": {
+    "events": [
+      {
+        "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+        "link": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-02T13:13:54Z",
+        "tags": [
+          "sanction"
+        ],
+        "risk_weight": 25,
+        "matched_keywords": [
+          "sanction"
+        ]
+      }
+    ],
+    "keyword_counts": {
+      "sanction": 1
+    },
+    "top_tags": [
+      "sanction"
+    ]
+  },
+  "impact": {
+    "import_cost_pressure": "LOW",
+    "input_price_risk": "LOW",
+    "supply_chain_risk": "HIGH"
+  }
+}
