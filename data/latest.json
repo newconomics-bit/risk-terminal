@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T17:05:52+07:00",
+    "generated_at": "2026-12-17T10:03:31+07:00",
     "timezone": "Asia/Jakarta",
     "version": "0.1.0",
     "pipeline_run_id": "manual-or-gha"
   },
   "status": {
-    "score": 35,
+    "score": 10,
     "level": "GREEN",
     "headline": "Kondisi relatif stabil.",
     "recommended_action": "Kondisi relatif stabil. Lanjutkan pemantauan rutin.",
     "components": {
       "currency_stress": 0,
       "commodity_stress": 0,
-      "geopolitical_stress": 25,
+      "geopolitical_stress": 0,
       "uncertainty_penalty": 10
     }
   },
@@ -21,10 +21,10 @@
     "fx": {
       "usdidr": {
         "symbol": "USDIDR",
-        "rate": 18432.534751,
+        "rate": 18392.396345,
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-16T17:05:52+07:00",
+        "as_of": "2026-12-17T10:03:30+07:00",
         "source": "open.er-api.com"
       }
     },
@@ -36,7 +36,7 @@
         "unit": "USD/bbl",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-16T17:05:52+07:00",
+        "as_of": "2026-12-17T10:03:30+07:00",
         "source": "fallback"
       },
       {
@@ -46,7 +46,7 @@
         "unit": "USD/oz",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-16T17:05:52+07:00",
+        "as_of": "2026-12-17T10:03:30+07:00",
         "source": "fallback"
       },
       {
@@ -56,37 +56,19 @@
         "unit": "USD/MT",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-16T17:05:52+07:00",
+        "as_of": "2026-12-17T10:03:30+07:00",
         "source": "fallback"
       }
     ]
   },
   "geopolitics": {
-    "events": [
-      {
-        "title": "Why have sanctions failed to make Iran and Russia back down?",
-        "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published_at": "2026-12-16T09:43:27Z",
-        "tags": [
-          "sanction"
-        ],
-        "risk_weight": 25,
-        "matched_keywords": [
-          "sanction"
-        ]
-      }
-    ],
-    "keyword_counts": {
-      "sanction": 1
-    },
-    "top_tags": [
-      "sanction"
-    ]
+    "events": [],
+    "keyword_counts": {},
+    "top_tags": []
   },
   "impact": {
     "import_cost_pressure": "LOW",
     "input_price_risk": "LOW",
-    "supply_chain_risk": "HIGH"
+    "supply_chain_risk": "LOW"
   }
 }
