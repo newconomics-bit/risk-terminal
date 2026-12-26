@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T09:55:01+07:00",
+    "generated_at": "2026-12-26T09:47:10+07:00",
     "timezone": "Asia/Jakarta",
     "version": "0.1.0",
     "pipeline_run_id": "manual-or-gha"
   },
   "status": {
-    "score": 35,
+    "score": 10,
     "level": "GREEN",
     "headline": "Kondisi relatif stabil.",
     "recommended_action": "Kondisi relatif stabil. Lanjutkan pemantauan rutin.",
     "components": {
       "currency_stress": 0,
       "commodity_stress": 0,
-      "geopolitical_stress": 25,
+      "geopolitical_stress": 0,
       "uncertainty_penalty": 10
     }
   },
@@ -21,10 +21,10 @@
     "fx": {
       "usdidr": {
         "symbol": "USDIDR",
-        "rate": 18428.689482,
+        "rate": 18430.876768,
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-25T09:55:01+07:00",
+        "as_of": "2026-12-26T09:47:10+07:00",
         "source": "open.er-api.com"
       }
     },
@@ -36,7 +36,7 @@
         "unit": "USD/bbl",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-25T09:55:01+07:00",
+        "as_of": "2026-12-26T09:47:10+07:00",
         "source": "fallback"
       },
       {
@@ -46,7 +46,7 @@
         "unit": "USD/oz",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-25T09:55:01+07:00",
+        "as_of": "2026-12-26T09:47:10+07:00",
         "source": "fallback"
       },
       {
@@ -56,37 +56,19 @@
         "unit": "USD/MT",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-25T09:55:01+07:00",
+        "as_of": "2026-12-26T09:47:10+07:00",
         "source": "fallback"
       }
     ]
   },
   "geopolitics": {
-    "events": [
-      {
-        "title": "Why are tensions high between the US and Cuba right now?",
-        "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published_at": "2026-12-24T21:56:13Z",
-        "tags": [
-          "sanction"
-        ],
-        "risk_weight": 25,
-        "matched_keywords": [
-          "sanction"
-        ]
-      }
-    ],
-    "keyword_counts": {
-      "sanction": 1
-    },
-    "top_tags": [
-      "sanction"
-    ]
+    "events": [],
+    "keyword_counts": {},
+    "top_tags": []
   },
   "impact": {
     "import_cost_pressure": "LOW",
     "input_price_risk": "LOW",
-    "supply_chain_risk": "HIGH"
+    "supply_chain_risk": "LOW"
   }
 }
