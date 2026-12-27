@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "generated_at": "2026-12-27T09:18:48+07:00",
+    "timezone": "Asia/Jakarta",
+    "version": "0.1.0",
+    "pipeline_run_id": "manual-or-gha"
+  },
+  "status": {
+    "score": 35,
+    "level": "GREEN",
+    "headline": "Kondisi relatif stabil.",
+    "recommended_action": "Kondisi relatif stabil. Lanjutkan pemantauan rutin.",
+    "components": {
+      "currency_stress": 0,
+      "commodity_stress": 0,
+      "geopolitical_stress": 25,
+      "uncertainty_penalty": 10
+    }
+  },
+  "market": {
+    "fx": {
+      "usdidr": {
+        "symbol": "USDIDR",
+        "rate": 18431.033576,
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-27T09:18:48+07:00",
+        "source": "open.er-api.com"
+      }
+    },
+    "commodities": [
+      {
+        "symbol": "BRENT",
+        "name": "Brent Crude Oil",
+        "price": 82.4,
+        "unit": "USD/bbl",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-27T09:18:48+07:00",
+        "source": "fallback"
+      },
+      {
+        "symbol": "GOLD",
+        "name": "Gold",
+        "price": 2650.0,
+        "unit": "USD/oz",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-27T09:18:48+07:00",
+        "source": "fallback"
+      },
+      {
+        "symbol": "CPO",
+        "name": "Crude Palm Oil",
+        "price": 920.0,
+        "unit": "USD/MT",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-27T09:18:48+07:00",
+        "source": "fallback"
+      }
+    ]
+  },
+  "geopolitics": {
+    "events": [
+      {
+        "title": "Can the US block China’s access to AI chips?",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-26T19:04:00Z",
+        "tags": [
+          "export_control"
+        ],
+        "risk_weight": 25,
+        "matched_keywords": [
+          "export control"
+        ]
+      }
+    ],
+    "keyword_counts": {
+      "export control": 1
+    },
+    "top_tags": [
+      "export_control"
+    ]
+  },
+  "impact": {
+    "import_cost_pressure": "LOW",
+    "input_price_risk": "LOW",
+    "supply_chain_risk": "HIGH"
+  }
+}
