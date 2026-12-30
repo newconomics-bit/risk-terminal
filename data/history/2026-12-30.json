@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "generated_at": "2026-12-30T10:16:44+07:00",
+    "timezone": "Asia/Jakarta",
+    "version": "0.1.0",
+    "pipeline_run_id": "manual-or-gha"
+  },
+  "status": {
+    "score": 40,
+    "level": "GREEN",
+    "headline": "Kondisi relatif stabil.",
+    "recommended_action": "Kondisi relatif stabil. Lanjutkan pemantauan rutin.",
+    "components": {
+      "currency_stress": 0,
+      "commodity_stress": 0,
+      "geopolitical_stress": 30,
+      "uncertainty_penalty": 10
+    }
+  },
+  "market": {
+    "fx": {
+      "usdidr": {
+        "symbol": "USDIDR",
+        "rate": 18470.511902,
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-30T10:16:44+07:00",
+        "source": "open.er-api.com"
+      }
+    },
+    "commodities": [
+      {
+        "symbol": "BRENT",
+        "name": "Brent Crude Oil",
+        "price": 82.4,
+        "unit": "USD/bbl",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-30T10:16:44+07:00",
+        "source": "fallback"
+      },
+      {
+        "symbol": "GOLD",
+        "name": "Gold",
+        "price": 2650.0,
+        "unit": "USD/oz",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-30T10:16:44+07:00",
+        "source": "fallback"
+      },
+      {
+        "symbol": "CPO",
+        "name": "Crude Palm Oil",
+        "price": 920.0,
+        "unit": "USD/MT",
+        "change_1d_pct": null,
+        "change_7d_pct": null,
+        "as_of": "2026-12-30T10:16:44+07:00",
+        "source": "fallback"
+      }
+    ]
+  },
+  "geopolitics": {
+    "events": [
+      {
+        "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+        "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-30T02:30:36Z",
+        "tags": [
+          "red_sea"
+        ],
+        "risk_weight": 30,
+        "matched_keywords": [
+          "red sea"
+        ]
+      }
+    ],
+    "keyword_counts": {
+      "red sea": 1
+    },
+    "top_tags": [
+      "red_sea"
+    ]
+  },
+  "impact": {
+    "import_cost_pressure": "LOW",
+    "input_price_risk": "LOW",
+    "supply_chain_risk": "HIGH"
+  }
+}
