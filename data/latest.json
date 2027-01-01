@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T10:27:59+07:00",
+    "generated_at": "2027-01-01T10:34:04+07:00",
     "timezone": "Asia/Jakarta",
     "version": "0.1.0",
     "pipeline_run_id": "manual-or-gha"
   },
   "status": {
-    "score": 10,
-    "level": "GREEN",
-    "headline": "Kondisi relatif stabil.",
-    "recommended_action": "Kondisi relatif stabil. Lanjutkan pemantauan rutin.",
+    "score": 50,
+    "level": "YELLOW",
+    "headline": "Waspadai tekanan kurs dan biaya input.",
+    "recommended_action": "Waspadai tekanan kurs dan biaya input. Tahan pembelian besar sampai tren lebih jelas. Pantau jalur pelayaran dan lead time pengiriman.",
     "components": {
       "currency_stress": 0,
       "commodity_stress": 0,
-      "geopolitical_stress": 0,
+      "geopolitical_stress": 40,
       "uncertainty_penalty": 10
     }
   },
@@ -21,10 +21,10 @@
     "fx": {
       "usdidr": {
         "symbol": "USDIDR",
-        "rate": 18498.618612,
+        "rate": 18496.743987,
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-31T10:27:58+07:00",
+        "as_of": "2027-01-01T10:34:04+07:00",
         "source": "open.er-api.com"
       }
     },
@@ -36,7 +36,7 @@
         "unit": "USD/bbl",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-31T10:27:58+07:00",
+        "as_of": "2027-01-01T10:34:04+07:00",
         "source": "fallback"
       },
       {
@@ -46,7 +46,7 @@
         "unit": "USD/oz",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-31T10:27:58+07:00",
+        "as_of": "2027-01-01T10:34:04+07:00",
         "source": "fallback"
       },
       {
@@ -56,19 +56,63 @@
         "unit": "USD/MT",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2026-12-31T10:27:58+07:00",
+        "as_of": "2027-01-01T10:34:04+07:00",
         "source": "fallback"
       }
     ]
   },
   "geopolitics": {
-    "events": [],
-    "keyword_counts": {},
-    "top_tags": []
+    "events": [
+      {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published_at": "2026-12-31T23:49:15Z",
+        "tags": [
+          "tariff"
+        ],
+        "risk_weight": 20,
+        "matched_keywords": [
+          "tariff"
+        ]
+      },
+      {
+        "title": "Trump announces 15 percent tariff on copper imports to US",
+        "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2027-01-01T01:41:26Z",
+        "tags": [
+          "tariff"
+        ],
+        "risk_weight": 20,
+        "matched_keywords": [
+          "tariff"
+        ]
+      },
+      {
+        "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+        "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2027-01-01T00:17:15Z",
+        "tags": [
+          "tariff"
+        ],
+        "risk_weight": 20,
+        "matched_keywords": [
+          "tariff"
+        ]
+      }
+    ],
+    "keyword_counts": {
+      "tariff": 3
+    },
+    "top_tags": [
+      "tariff"
+    ]
   },
   "impact": {
     "import_cost_pressure": "LOW",
     "input_price_risk": "LOW",
-    "supply_chain_risk": "LOW"
+    "supply_chain_risk": "HIGH"
   }
 }
