@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T10:34:04+07:00",
+    "generated_at": "2027-01-02T10:08:05+07:00",
     "timezone": "Asia/Jakarta",
     "version": "0.1.0",
     "pipeline_run_id": "manual-or-gha"
@@ -21,10 +21,10 @@
     "fx": {
       "usdidr": {
         "symbol": "USDIDR",
-        "rate": 18496.743987,
+        "rate": 18504.276371,
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2027-01-01T10:34:04+07:00",
+        "as_of": "2027-01-02T10:08:05+07:00",
         "source": "open.er-api.com"
       }
     },
@@ -36,7 +36,7 @@
         "unit": "USD/bbl",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2027-01-01T10:34:04+07:00",
+        "as_of": "2027-01-02T10:08:05+07:00",
         "source": "fallback"
       },
       {
@@ -46,7 +46,7 @@
         "unit": "USD/oz",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2027-01-01T10:34:04+07:00",
+        "as_of": "2027-01-02T10:08:05+07:00",
         "source": "fallback"
       },
       {
@@ -56,7 +56,7 @@
         "unit": "USD/MT",
         "change_1d_pct": null,
         "change_7d_pct": null,
-        "as_of": "2027-01-01T10:34:04+07:00",
+        "as_of": "2027-01-02T10:08:05+07:00",
         "source": "fallback"
       }
     ]
@@ -64,10 +64,10 @@
   "geopolitics": {
     "events": [
       {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published_at": "2026-12-31T23:49:15Z",
+        "published_at": "2027-01-01T10:43:50Z",
         "tags": [
           "tariff"
         ],
@@ -77,36 +77,25 @@
         ]
       },
       {
-        "title": "Trump announces 15 percent tariff on copper imports to US",
-        "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+        "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+        "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
         "source": "Al Jazeera",
-        "published_at": "2027-01-01T01:41:26Z",
+        "published_at": "2027-01-01T23:32:57Z",
         "tags": [
-          "tariff"
+          "sanction"
         ],
-        "risk_weight": 20,
+        "risk_weight": 25,
         "matched_keywords": [
-          "tariff"
-        ]
-      },
-      {
-        "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-        "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published_at": "2027-01-01T00:17:15Z",
-        "tags": [
-          "tariff"
-        ],
-        "risk_weight": 20,
-        "matched_keywords": [
-          "tariff"
+          "sanction"
         ]
       }
     ],
     "keyword_counts": {
-      "tariff": 3
+      "tariff": 1,
+      "sanction": 1
     },
     "top_tags": [
+      "sanction",
       "tariff"
     ]
   },
